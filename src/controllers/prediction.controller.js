@@ -45,6 +45,7 @@ async function predict(req, res) {
             prediction: prediction,
             featureCount: meta.featureCount || features.length,
             source: meta.source,
+            correlationId: meta.correlationId,
             latencyMs: latencyMs
         });
 

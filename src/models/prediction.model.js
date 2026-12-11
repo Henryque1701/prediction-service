@@ -18,6 +18,9 @@ const predictionSchema = new mongoose.Schema({
     source: {
         type: String
     },
+    correlationId: {
+        type: String
+    },
     latencyMs: {
         type: Number
     }
